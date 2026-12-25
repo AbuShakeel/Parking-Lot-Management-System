@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="534" viewBox="0 0 1200 534">
+<rect width="1200" height="100%" rx="14" fill="#12161c"/>
+<text x="30" y="34" fill="#93bce0" font-family="monospace" font-size="16">Program output — Parking Lot Management System</text>
+<text x="30" y="70" fill="#e6ebf0" font-family="monospace" font-size="18">======= PARKING LOT MANAGEMENT =======</text>
+<text x="30" y="97" fill="#e6ebf0" font-family="monospace" font-size="18">Enter choice: 4</text>
+<text x="30" y="124" fill="#e6ebf0" font-family="monospace" font-size="18">Registration number to search: TN01AB1234</text>
+<text x="30" y="151" fill="#e6ebf0" font-family="monospace" font-size="18">Found in slot 1 | Type: Car | Entry hour: 09:00</text>
+<text x="30" y="178" fill="#e6ebf0" font-family="monospace" font-size="18"></text>
+<text x="30" y="205" fill="#e6ebf0" font-family="monospace" font-size="18">----------- PARKING STATUS -----------</text>
+<text x="30" y="232" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  1 : OCCUPIED | TN01AB1234         | Car</text>
+<text x="30" y="259" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  2 : AVAILABLE</text>
+<text x="30" y="286" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  3 : AVAILABLE</text>
+<text x="30" y="313" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  4 : AVAILABLE</text>
+<text x="30" y="340" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  5 : AVAILABLE</text>
+<text x="30" y="367" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  6 : AVAILABLE</text>
+<text x="30" y="394" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  7 : AVAILABLE</text>
+<text x="30" y="421" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  8 : AVAILABLE</text>
+<text x="30" y="448" fill="#e6ebf0" font-family="monospace" font-size="18">Slot  9 : AVAILABLE</text>
+<text x="30" y="475" fill="#e6ebf0" font-family="monospace" font-size="18">Slot 10 : AVAILABLE</text>
+<text x="30" y="502" fill="#e6ebf0" font-family="monospace" font-size="18">Available slots: 9/10</text>
+</svg>
