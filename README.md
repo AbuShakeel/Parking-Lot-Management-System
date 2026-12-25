@@ -2,7 +2,7 @@
 
 **Course:** 26GE005 – Problem Solving Using C  
 **Project:** Project 20  
-**Team number:** To be filled in when assigned  
+**Team number:**  
 **Academic year:** 2026–27 | Semester I
 
 ## Team members
@@ -94,7 +94,3 @@ Complete this section to reflect the work actually carried out by each member be
 - ABU SHAKEEL A – Program design, integration and repository preparation
 - DEEPITH R – Function development and testing 
 - NARESH L – Test-case review and report preparation
-
-## Submission checklist
-
-Fill in the assigned team number and faculty details if required. Confirm the project title with the course faculty. Each member should run the program and understand the functions they explain during the demonstration.
