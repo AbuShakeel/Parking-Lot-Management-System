@@ -91,9 +91,9 @@ See the `screenshots` folder for output captures covering vehicle entry and slot
 
 Complete this section to reflect the work actually carried out by each member before submission.
 
-- ABU SHAKEEL A – [add actual contribution]
-- DEEPITH R – [add actual contribution]
-- NARESH L – [add actual contribution]
+- ABU SHAKEEL A – Programmer
+- DEEPITH R – Researcher
+- NARESH L – Bug Fixes
 
 ## Submission checklist
 
