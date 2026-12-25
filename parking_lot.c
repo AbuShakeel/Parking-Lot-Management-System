@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-#include <ctype.h>
 
 #define SLOTS 10
 #define REG_LEN 20
@@ -13,6 +12,12 @@ typedef struct {
     VehicleType type;
     int entryHour;
 } ParkingSlot;
+
+/* A union reuses the same memory for the hourly rate and final fee. */
+typedef union {
+    int hourlyRate;
+    int totalFee;
+} ParkingBill;
 
 const char *typeName(VehicleType t) {
     switch (t) {
@@ -63,8 +68,13 @@ void showSlots(ParkingSlot slots[]) {
 void vehicleEntry(ParkingSlot slots[]) {
     char reg[REG_LEN];
     int type, hour, i;
+
     printf("Registration number: ");
-    scanf("%19s", reg);
+    if (scanf("%19s", reg) != 1) {
+        clearInput();
+        printf("Invalid registration number.\n");
+        return;
+    }
 
     if (findVehicle(slots, reg) != -1) {
         printf("This vehicle is already parked.\n");
@@ -100,9 +110,15 @@ void vehicleEntry(ParkingSlot slots[]) {
 
 void vehicleExit(ParkingSlot slots[]) {
     char reg[REG_LEN];
-    int hour, index, duration, amount;
+    int hour, index, duration;
+    ParkingBill bill;
+
     printf("Registration number: ");
-    scanf("%19s", reg);
+    if (scanf("%19s", reg) != 1) {
+        clearInput();
+        printf("Invalid registration number.\n");
+        return;
+    }
 
     index = findVehicle(slots, reg);
     if (index == -1) {
@@ -119,14 +135,16 @@ void vehicleExit(ParkingSlot slots[]) {
 
     duration = (hour - slots[index].entryHour + 24) % 24;
     if (duration == 0) duration = 1;
-    amount = duration * rate(slots[index].type);
+
+    bill.hourlyRate = rate(slots[index].type);
+    bill.totalFee = duration * bill.hourlyRate;
 
     printf("\n--- PARKING BILL ---\n");
     printf("Registration : %s\n", slots[index].reg);
     printf("Vehicle type : %s\n", typeName(slots[index].type));
     printf("Duration     : %d hour(s)\n", duration);
-    printf("Rate         : Rs.%d/hour\n", rate(slots[index].type));
-    printf("Total fee    : Rs.%d\n", amount);
+    printf("Rate         : Rs.%d/hour\n", bill.hourlyRate);
+    printf("Total fee    : Rs.%d\n", bill.totalFee);
 
     slots[index].occupied = 0;
     slots[index].reg[0] = '\0';
@@ -136,8 +154,13 @@ void vehicleExit(ParkingSlot slots[]) {
 void searchVehicle(ParkingSlot slots[]) {
     char reg[REG_LEN];
     int index;
+
     printf("Registration number to search: ");
-    scanf("%19s", reg);
+    if (scanf("%19s", reg) != 1) {
+        clearInput();
+        printf("Invalid registration number.\n");
+        return;
+    }
     index = findVehicle(slots, reg);
 
     if (index == -1)
@@ -150,6 +173,7 @@ void searchVehicle(ParkingSlot slots[]) {
 
 void showStatistics(ParkingSlot slots[]) {
     int i, occupied = 0, counts[4] = {0};
+
     for (i = 0; i < SLOTS; i++) {
         if (slots[i].occupied) {
             occupied++;
