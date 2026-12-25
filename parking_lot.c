@@ -144,7 +144,7 @@ void vehicleExit(ParkingSlot slots[]) {
     printf("Registration : %s\n", slots[index].reg);
     printf("Vehicle type : %s\n", typeName(slots[index].type));
     printf("Duration     : %d hour(s)\n", duration);
-    printf("Rate         : Rs.%d/hour\n", bill.hourlyRate);
+    printf("Rate         : Rs.%d/hour\n", hourlyRate);
     printf("Total fee    : Rs.%d\n", bill.totalFee);
 
     slots[index].occupied = 0;
