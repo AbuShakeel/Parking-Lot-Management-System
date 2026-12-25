@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850">
+<rect width="1100" height="850" rx="14" fill="#191c20"/><rect x="0" y="0" width="1100" height="42" rx="14" fill="#2d3138"/>
+<circle cx="24" cy="21" r="6" fill="#ee5f56"/><circle cx="45" cy="21" r="6" fill="#f2be46"/><circle cx="66" cy="21" r="6" fill="#58be6e"/>
+<text x="90" y="27" font-family="monospace" font-size="15" fill="#e0e4e8">Parking Lot Management — Vehicle entry and slot status</text>
+<g font-family="monospace" font-size="17" fill="#e0e4e8">
+<text x="24" y="78">===== PARKING LOT MANAGEMENT =====</text>
+<text x="24" y="108">1. Vehicle Entry</text><text x="24" y="138">2. Vehicle Exit and Fee</text><text x="24" y="168">3. Display Parking Slots</text><text x="24" y="198">4. Search Vehicle</text><text x="24" y="228">5. Parking Statistics</text><text x="24" y="258">0. Exit</text>
+<text x="24" y="288">Enter choice: 1</text><text x="24" y="318">Registration number: TN01AB1234</text><text x="24" y="348">Vehicle type (1-Bike, 2-Car, 3-Truck): 2</text><text x="24" y="378">Entry hour (0-23): 22</text><text x="24" y="408">Vehicle parked successfully in slot 1.</text>
+<text x="24" y="458">===== PARKING LOT MANAGEMENT =====</text>
+<text x="24" y="488">1. Vehicle Entry</text><text x="24" y="518">2. Vehicle Exit and Fee</text><text x="24" y="548">3. Display Parking Slots</text><text x="24" y="578">4. Search Vehicle</text><text x="24" y="608">5. Parking Statistics</text><text x="24" y="638">0. Exit</text><text x="24" y="668">Enter choice: 3</text>
+<text x="24" y="708">--- PARKING STATUS ---</text><text x="24" y="738">Slot  1 : OCCUPIED | TN01AB1234 | Car</text><text x="24" y="768">Slot  2–10 : AVAILABLE</text><text x="24" y="808">Available: 9 / 10</text>
+</g></svg>
