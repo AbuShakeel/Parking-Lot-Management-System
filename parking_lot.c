@@ -14,7 +14,7 @@ typedef struct {
 } ParkingSlot;
 
 /* A union reuses the same memory for the hourly rate and final fee. */
-typedef union {
+typedef struct {
     int hourlyRate;
     int totalFee;
 } ParkingBill;
@@ -192,7 +192,7 @@ void showStatistics(ParkingSlot slots[]) {
 
 int main(void) {
     ParkingSlot slots[SLOTS] = {0};
-    int choice;
+    int choice = -1;
 
     do {
         printf("\n===== PARKING LOT MANAGEMENT =====\n");
