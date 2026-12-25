@@ -91,9 +91,9 @@ See the `screenshots` folder for output captures covering vehicle entry and slot
 
 Complete this section to reflect the work actually carried out by each member before submission.
 
-- ABU SHAKEEL A – Programmer
-- DEEPITH R – Researcher
-- NARESH L – Bug Fixes
+- ABU SHAKEEL A – Program design, integration and repository preparation
+- DEEPITH R – Function development and testing 
+- NARESH L – Test-case review and report preparation
 
 ## Submission checklist
 
