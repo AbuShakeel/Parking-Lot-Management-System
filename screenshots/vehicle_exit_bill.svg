@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410">
+<rect width="1100" height="410" rx="14" fill="#191c20"/><rect x="0" y="0" width="1100" height="42" rx="14" fill="#2d3138"/>
+<circle cx="24" cy="21" r="6" fill="#ee5f56"/><circle cx="45" cy="21" r="6" fill="#f2be46"/><circle cx="66" cy="21" r="6" fill="#58be6e"/>
+<text x="90" y="27" font-family="monospace" font-size="15" fill="#e0e4e8">Parking Lot Management — Exit and fee calculation</text>
+<g font-family="monospace" font-size="18" fill="#e0e4e8">
+<text x="24" y="85">Enter choice: 2</text><text x="24" y="120">Registration number: TN01AB1234</text><text x="24" y="155">Exit hour (0-23): 2</text>
+<text x="24" y="205">--- PARKING BILL ---</text><text x="24" y="240">Registration : TN01AB1234</text><text x="24" y="275">Vehicle type : Car</text><text x="24" y="310">Duration     : 4 hour(s)</text><text x="24" y="345">Rate         : Rs.20/hour</text><text x="570" y="345">Total fee: Rs.80</text><text x="24" y="385">Vehicle exited successfully.</text>
+</g></svg>
