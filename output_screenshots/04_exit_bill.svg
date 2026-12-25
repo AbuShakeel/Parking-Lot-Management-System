@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372">
+<rect width="1200" height="100%" rx="14" fill="#12161c"/>
+<text x="30" y="34" fill="#93bce0" font-family="monospace" font-size="16">Program output — Parking Lot Management System</text>
+<text x="30" y="70" fill="#e6ebf0" font-family="monospace" font-size="18">======= PARKING LOT MANAGEMENT =======</text>
+<text x="30" y="97" fill="#e6ebf0" font-family="monospace" font-size="18">Enter choice: 2</text>
+<text x="30" y="124" fill="#e6ebf0" font-family="monospace" font-size="18">Registration number: TN01AB1234</text>
+<text x="30" y="151" fill="#e6ebf0" font-family="monospace" font-size="18">Exit hour (0-23): 12</text>
+<text x="30" y="178" fill="#e6ebf0" font-family="monospace" font-size="18">------------- PARKING BILL ------------</text>
+<text x="30" y="205" fill="#e6ebf0" font-family="monospace" font-size="18">Registration : TN01AB1234</text>
+<text x="30" y="232" fill="#e6ebf0" font-family="monospace" font-size="18">Vehicle type : Car</text>
+<text x="30" y="259" fill="#e6ebf0" font-family="monospace" font-size="18">Duration     : 3 hour(s)</text>
+<text x="30" y="286" fill="#e6ebf0" font-family="monospace" font-size="18">Rate         : Rs.20/hour</text>
+<text x="30" y="313" fill="#e6ebf0" font-family="monospace" font-size="18">Total fee    : Rs.60</text>
+<text x="30" y="340" fill="#e6ebf0" font-family="monospace" font-size="18">Vehicle exited successfully.</text>
+</svg>
