@@ -17,7 +17,7 @@
 
 This menu-driven C program manages ten parking slots. It can register vehicles, allocate the first available slot, display slot availability, search for a vehicle by registration number, calculate a parking fee when a vehicle exits, and display parking statistics.
 
-Vehicle details are stored in an array of structures. An enumerated type represents Bike, Car and Truck. The parking bill uses a structure to keep the hourly rate and total fee as separate values.
+Vehicle details are stored in an array of structures. An enumerated type represents Bike, Car and Truck. The parking bill uses a union to reuse storage for the hourly rate and calculated total fee.
 
 ## Features
 
@@ -77,7 +77,7 @@ gcc -std=c11 -Wall -Wextra -pedantic parking_lot.c -o parking_lot
 
 ## Output screenshots
 
-See the `output_screenshots` folder for captures covering vehicle entry, search and slot status, statistics, and exit billing.
+See the `screenshots` folder for output captures covering vehicle entry and slot status, plus exit billing.
 
 ## Limitations
 
