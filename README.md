@@ -68,6 +68,7 @@ gcc -std=c11 -Wall -Wextra -pedantic parking_lot.c -o parking_lot
 
 - Structures and `typedef`
 - Enumerated data types (`enum`)
+- Unions (`union`) for shared parking-bill storage
 - Arrays of structures
 - Character arrays and string comparison (`strcmp`)
 - Functions and function parameters
