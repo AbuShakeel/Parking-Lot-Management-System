@@ -110,7 +110,7 @@ void vehicleEntry(ParkingSlot slots[]) {
 
 void vehicleExit(ParkingSlot slots[]) {
     char reg[REG_LEN];
-    int hour, index, duration;
+    int hour, index, duration, hourlyRate;
     ParkingBill bill;
 
     printf("Registration number: ");
@@ -137,7 +137,8 @@ void vehicleExit(ParkingSlot slots[]) {
     if (duration == 0) duration = 1;
 
     bill.hourlyRate = rate(slots[index].type);
-    bill.totalFee = duration * bill.hourlyRate;
+    hourlyRate = bill.hourlyRate;
+    bill.totalFee = duration * hourlyRate;
 
     printf("\n--- PARKING BILL ---\n");
     printf("Registration : %s\n", slots[index].reg);
